@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<?AutomationStudio Version="6.7.0.187"?>
+<ProjectOptions
+  IecNamingConventions="true"
+  IecKeywordsAsStructureMembers="false"
+  IecExtendedConstants="true"
+  LogicalDirectory="C:\Users\h2kan\Work\Git\mocs_proto\MOCS_AS\AS_MOCS_proto\Logical\"
+  TempDirectory="C:\Users\h2kan\Work\Git\mocs_proto\MOCS_AS\AS_MOCS_proto\Temp\"
+  AutomationStudioVersion="6.7.0.187"
+  AutomationStudioEdition="Standard"
+  BuildCrossReference="false"
+  ActiveConfiguration="Config1"
+  CreateAnsiCDeclarations="false" />

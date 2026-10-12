@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Toc Version="2" MinorVersion="0">
+	<Application>
+		<Class Name="Os">
+			<Folder Name="Brm" ProjectDependent="1" IgnoreDifference="0">
+				<File Name="@cfX20CPx68x.br" Size="4944" HashValue="F595C493F6C10A1A21A48D641A30B3A1" ProjectDependent="1" IgnoreDifference="0" />
+				<File Name="@sbX20CPx68x.br" Size="1820" HashValue="E465CB7A482000D89092C05D2AFD3F3C" ProjectDependent="1" IgnoreDifference="0" />
+			</Folder>
+			<Folder Name="System" ProjectDependent="1" IgnoreDifference="0">
+				<Folder Name="BASE" ProjectDependent="1" IgnoreDifference="0">
+					<Folder Name="COMPONENTS" ProjectDependent="1" IgnoreDifference="0">
+						<File Name="ArLcTextP.br" Size="314840" HashValue="EA47CCF01C9DF755623A19817B3F5D6A" ProjectDependent="1" IgnoreDifference="0" />
+						<File Name="ArUnitSys.br" Size="282052" HashValue="CE2E94DB8C2145F19CDFE8A4FC5D2074" ProjectDependent="1" IgnoreDifference="0" />
+					</Folder>
+					<Folder Name="FW" ProjectDependent="1" IgnoreDifference="0">
+						<File Name="0030#0.bl.gz" Size="34359" HashValue="4E89C62BBDA9586923F8E899686E821A" ProjectDependent="1" IgnoreDifference="0" />
+					</Folder>
+					<Folder Name="HWD" ProjectDependent="1" IgnoreDifference="0">
+						<File Name="AsHwdhw_upl.xml.gz" Size="16682" HashValue="1F8CB47A6E5E25070E3F91F51E70879F" ProjectDependent="1" IgnoreDifference="0" />
+						<File Name="AsHwdx20cpx68x.xml.gz" Size="16689" HashValue="32A59F8F661E3072EDAE2AB79ADCB22E" ProjectDependent="1" IgnoreDifference="0" />
+					</Folder>
+				</Folder>
+				<Folder Name="DKM" ProjectDependent="1" IgnoreDifference="0">
+					<File Name="dkm_opcua.out.gz" Size="935366" HashValue="AEF2F1FE9F42CD4F8955C734AD15E33B" ProjectDependent="1" IgnoreDifference="0" />
+					<File Name="dkm_scm.out" Size="116544" HashValue="315F67BB494F4F09BCBD446A86CCE4DB" ProjectDependent="1" IgnoreDifference="0" />
+					<File Name="dkms.xml" Size="179" HashValue="9CF0824E08EA1C7D1ED8A52D6203814C" ProjectDependent="1" IgnoreDifference="0" />
+				</Folder>
+				<Folder Name="SDM" ProjectDependent="1" IgnoreDifference="0">
+					<File Name="arsdm.tar.gz" Size="536245" HashValue="A4A9BA7E6ABC0E7B297D6F541A4E9F56" ProjectDependent="1" IgnoreDifference="0" />
+				</Folder>
+				<Folder Name="TOC" ProjectDependent="1" IgnoreDifference="0">
+					<File Name="ftoc.xml" Size="185" HashValue="5236588FC50BAFD15276E800159B75C0" ProjectDependent="1" IgnoreDifference="0" />
+				</Folder>
+				<Folder Name="WEBSERV" ProjectDependent="1" IgnoreDifference="0">
+					<File Name="ArWebServ.br" Size="86764" HashValue="ADDD60998DCE6CC58E4BA38315C8EC17" ProjectDependent="1" IgnoreDifference="0" />
+				</Folder>
+			</Folder>
+		</Class>
+		<Memory Name="SYSROM">
+			<Module Name="::$$sysconf" Type="129" Size="88060" Modified="2026-08-31 13:56:25" Version="1.0.0.0" ProjectDependent="1" Reboot="1" />
+			<Module Name="::TCData" Type="209" Size="3526656" Modified="2026-08-31 13:56:25" Version="1.0.0.0" ProjectDependent="1" />
+			<Module Name="::arconfig" Type="132" Size="3112" Modified="2026-08-31 13:56:25" Version="1.0.0.0" ProjectDependent="1" Reboot="1" />
+			<Module Name="::asfw" Type="67" Size="1127796" Modified="2026-08-31 13:56:26" Version="1.0.0.0" ProjectDependent="1" Reboot="1" />
+			<Module Name="::ashwd" Type="67" Size="2720" Modified="2026-08-31 13:56:26" Version="1.0.0.0" ProjectDependent="1" Reboot="1" />
+		</Memory>
+		<Memory Name="USERROM">
+			<Module Name="::BRRole" Type="136" Size="1364" Modified="2026-08-31 13:56:25" Version="1.0.0.0" ProjectDependent="1" />
+			<Module Name="::FWRules" Type="136" Size="480" Modified="2026-08-31 13:56:25" Version="1.0.0.0" ProjectDependent="1" />
+			<Module Name="::UaCsConfig" Type="136" Size="5764" Modified="2026-08-31 13:56:25" Version="6.0.0.0" ProjectDependent="1" Reboot="1" />
+			<Module Name="::ashwac" Type="136" Size="236" Modified="2026-08-31 13:56:25" Version="1.0.0.0" ProjectDependent="1" />
+			<Module Name="::iomap" Type="50" Size="7084" Modified="2026-08-31 13:56:25" Version="1.0.0.0" ProjectDependent="1" />
+			<Module Name="::udbdef" Type="210" Size="70288" Modified="2023-06-15 15:47:03" Version="0.1.0.0" ProjectDependent="1" />
+		</Memory>
+	</Application>
+</Toc>

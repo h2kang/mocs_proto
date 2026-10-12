@@ -1,0 +1,78 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<?AutomationStudio FileVersion="4.9" WorkingVersion="6.7"?>
+<RuleSetOptions UsesUTCTime="True">
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\config1\x20cp1686x\ashwac.br">
+    <Prerequisite ID="$(AS_PROJECT_PATH)\physical\config1\hardware.hw" LastWriteTime="2026-08-31 04:56:12" />
+    <CommandLine Parameter="&quot;$(AS_PROJECT_PATH)\Physical\Config1\Hardware.hw&quot;  -o &quot;$(AS_PROJECT_PATH)\Temp\Objects\Config1\X20CP1686X\ashwac.br&quot; -L &quot;AsIecCon: V*, astime: V*, operator: V*, runtime: V*&quot; -c &quot;Config1&quot; -B 6.0.2 -P &quot;$(AS_PROJECT_PATH)&quot; -v 1.0.0 " />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\config1\x20cp1686x\sysconf.br">
+    <Prerequisite ID="$(AS_PROJECT_PATH)\physical\config1\hardware.hw" LastWriteTime="2026-08-31 04:56:12" />
+    <CommandLine Parameter="&quot;$(AS_PROJECT_PATH)\Physical\Config1\Hardware.hw&quot;  -v 1.0.0 -c &quot;Config1&quot; -sysconf -Z &quot;OpcUaCs: 6.0.0, UnitSystem: n.d, TextSystem: n.d, RemanentData: n.d, IEC: n.d, FMUExport: n.d, AAS: n.d&quot; -o &quot;$(AS_PROJECT_PATH)\Temp\Objects\Config1\X20CP1686X\sysconf.br&quot; -P &quot;$(AS_PROJECT_PATH)&quot; -s &quot;Config1&quot; -B 6.0.2 " />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\config1\x20cp1686x\asfw.br">
+    <Prerequisite ID="$(AS_PROJECT_PATH)\physical\config1\hardware.hw" LastWriteTime="2026-08-31 04:56:12" />
+    <CommandLine Parameter="&quot;$(AS_PROJECT_PATH)\Physical\Config1\Hardware.hw&quot;  -v 1.0.0 -o &quot;$(AS_PROJECT_PATH)\Temp\Objects\Config1\X20CP1686X\asfw.br&quot; -P &quot;$(AS_PROJECT_PATH)&quot; -c &quot;Config1&quot; -zip -s &quot;Config1&quot; -firmware -Z &quot;OpcUaCs: 6.0.0, UnitSystem: n.d, TextSystem: n.d, RemanentData: n.d, IEC: n.d, FMUExport: n.d, AAS: n.d&quot; -B 6.0.2 " />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\config1\x20cp1686x\ashwd.br">
+    <Prerequisite ID="$(AS_PROJECT_PATH)\physical\config1\hardware.hw" LastWriteTime="2026-08-31 04:56:12" />
+    <CommandLine Parameter="&quot;$(AS_PROJECT_PATH)\Physical\Config1\Hardware.hw&quot;  -v 1.0.0 -o &quot;$(AS_PROJECT_PATH)\Temp\Objects\Config1\X20CP1686X\ashwd.br&quot; -P &quot;$(AS_PROJECT_PATH)&quot; -c &quot;Config1&quot; -zip -s &quot;Config1&quot; -hwd -Z &quot;OpcUaCs: 6.0.0, UnitSystem: n.d, TextSystem: n.d, RemanentData: n.d, IEC: n.d, FMUExport: n.d, AAS: n.d&quot; -B 6.0.2 " />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\config1\x20cp1686x\arconfig.br">
+    <Prerequisite ID="$(AS_PROJECT_PATH)\physical\config1\hardware.hw" LastWriteTime="2026-08-31 04:56:12" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\physical\config1\x20cp1686x\iomap.iom" LastWriteTime="2026-06-16 11:35:42" />
+    <CommandLine Parameter="&quot;$(AS_PROJECT_PATH)\Physical\Config1\Hardware.hw&quot; &quot;$(AS_PROJECT_PATH)\Physical\Config1\X20CP1686X\IoMap.iom&quot;  -arconfig -C &quot;/COMT=2500 /IP=127.0.0.1 /PT=11169 /AM=*&quot; -D &quot;/IF=tcpip&quot; -c &quot;Config1&quot; -v 1.0.0 -Z &quot;OpcUaCs: 6.0.0, UnitSystem: n.d, TextSystem: n.d, RemanentData: n.d, IEC: n.d, FMUExport: n.d, AAS: n.d&quot; -o &quot;$(AS_PROJECT_PATH)\Temp\Objects\Config1\X20CP1686X\arconfig.br&quot; &quot;$(AS_PROJECT_PATH)\Temp\Objects\Config1\X20CP1686X\ChannelConfiguration.xml&quot; &quot;$(AS_PROJECT_PATH)\Temp\Objects\Config1\X20CP1686X\ReActionTechnologyConfiguration.xml&quot; -P &quot;$(AS_PROJECT_PATH)&quot; -s &quot;Config1&quot; -B 6.0.2 " />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\config1\x20cp1686x\udbdef.br">
+    <Prerequisite ID="$(AS_PATH)\as\technologypackages\unitsystem\n.d\transfer\modules\sg4\udbdef.br" LastWriteTime="2026-06-16 11:37:06" />
+    <CommandLine Parameter="$(AS_PATH)\AS\TechnologyPackages\UnitSystem\n.d\Transfer\Modules\SG4\udbdef.br, $(AS_PROJECT_PATH)\Temp\Objects\Config1\X20CP1686X\udbdef.br" />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\config1\x20cp1686x\iomap.br">
+    <Prerequisite ID="$(AS_PROJECT_PATH)\physical\config1\x20cp1686x\iomap.iom" LastWriteTime="2026-06-16 11:35:42" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\physical\config1\x20cp1686x\pvmap.vvm" LastWriteTime="2026-06-16 11:35:42" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\physical\config1\hardware.hw" LastWriteTime="2026-08-31 04:56:12" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\physical\config1\x20cp1686x\cpu.sw" LastWriteTime="2026-08-31 04:43:20" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\config1\x20cp1686x\channelconfiguration.xml" LastWriteTime="2026-08-31 04:56:24" />
+    <CommandLine Parameter="&quot;$(AS_PROJECT_PATH)\Physical\Config1\X20CP1686X\IoMap.iom&quot; &quot;$(AS_PROJECT_PATH)\Physical\Config1\X20CP1686X\PvMap.vvm&quot;  -m &quot;$(AS_PROJECT_PATH)\Temp\Objects\Config1\X20CP1686X\ConfigInfo.cfi&quot; -g &quot;$(AS_PROJECT_PATH)\Temp\Objects\Declarations.lst&quot; -x &quot;$(AS_PROJECT_PATH)\Temp\Objects\Config1\X20CP1686X\ChannelConfiguration.xml&quot; -v 1.0.0 -f &quot;$(AS_PROJECT_PATH)\Temp\Objects\Config1\X20CP1686X&quot; -iomap -o &quot;$(AS_PROJECT_PATH)\Temp\Objects\Config1\X20CP1686X\iomap.br&quot; -B 6.0.2 -P &quot;$(AS_PROJECT_PATH)&quot; -s &quot;Config1.X20CP1686X&quot;" />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\config1\x20cp1686x\tcdata\tcdata.imx">
+    <Prerequisite ID="$(AS_PATH)\as\technologypackages\textsystem\n.d\objectcatalog\elements\textconfig\template\tc.textconfig" LastWriteTime="2026-06-16 11:35:42" />
+    <CommandLine Parameter=" -o &quot;$(AS_PROJECT_PATH)\Temp\Objects\Config1\X20CP1686X\TCData\TCData.imx&quot; -c &quot;$(AS_PATH)\AS\TechnologyPackages\TextSystem\n.d\ObjectCatalog\Elements\TextConfig\Template\TC.textconfig&quot; -I &quot;$(AS_PATH)\AS\System\6.0.2&quot; &quot;$(AS_PATH)\AS\TechnologyPackages\UnitSystem\n.d&quot; -P &quot;$(AS_PROJECT_PATH)&quot;" />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\config1\x20cp1686x\tcdata\tcdata.s18d">
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\config1\x20cp1686x\tcdata\tcdata.imx" LastWriteTime="2026-08-31 04:56:24" />
+    <CommandLine Parameter="&quot;$(AS_PROJECT_PATH)\Temp\Objects\Config1\X20CP1686X\TCData\TCData.imx&quot; -o &quot;$(AS_PROJECT_PATH)\Temp\Objects\Config1\X20CP1686X\TCData\TCData.s18d&quot;" />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\config1\x20cp1686x\tcdata.br">
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\config1\x20cp1686x\tcdata\tcdata.s18d" LastWriteTime="2026-08-31 04:56:24" />
+    <CommandLine Parameter="&quot;$(AS_PROJECT_PATH)\Temp\Objects\Config1\X20CP1686X\TCData\TCData.s18d&quot;  -o &quot;$(AS_PROJECT_PATH)\Temp\Objects\Config1\X20CP1686X\TCData.br&quot; -t TextModule -v 1.0.0" />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\config1\x20cp1686x\uacsconfig.br">
+    <Prerequisite ID="$(AS_PROJECT_PATH)\physical\config1\x20cp1686x\connectivity\opcuacs\uacsconfig.uacfg" LastWriteTime="2026-08-31 04:43:20" />
+    <CommandLine Parameter="&quot;$(AS_PROJECT_PATH)\Physical\Config1\X20CP1686X\Connectivity\OpcUaCs\UaCsConfig.uacfg&quot;  -o &quot;$(AS_PROJECT_PATH)\Temp\Objects\Config1\X20CP1686X\UaCsConfig.br&quot; -zip -warmRestart -B 6.0.2 -z 6.0.0 -P &quot;$(AS_PROJECT_PATH)&quot; -c &quot;Config1&quot; -H &quot;$(AS_PROJECT_PATH)\Physical\Config1\Hardware.hw&quot;  -v 1.0.0" />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\config1\x20cp1686x\brrole.br">
+    <Prerequisite ID="$(AS_PROJECT_PATH)\physical\config1\x20cp1686x\accessandsecurity\userrolesystem\brrole.brrole" LastWriteTime="2026-08-31 04:43:20" />
+    <CommandLine Parameter="&quot;$(AS_PROJECT_PATH)\Physical\Config1\X20CP1686X\AccessAndSecurity\UserRoleSystem\BRRole.brrole&quot;  -o &quot;$(AS_PROJECT_PATH)\Temp\Objects\Config1\X20CP1686X\BRRole.br&quot; -zip -B 6.0.2 -z n.d -P &quot;$(AS_PROJECT_PATH)&quot; -c &quot;Config1&quot; -H &quot;$(AS_PROJECT_PATH)\Physical\Config1\Hardware.hw&quot;  -v 1.0.0" />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\temp\objects\config1\x20cp1686x\fwrules.br">
+    <Prerequisite ID="$(AS_PROJECT_PATH)\physical\config1\x20cp1686x\accessandsecurity\firewall\rules.firewallrules" LastWriteTime="2026-08-31 04:43:20" />
+    <CommandLine Parameter="&quot;$(AS_PROJECT_PATH)\Physical\Config1\X20CP1686X\AccessAndSecurity\Firewall\Rules.firewallRules&quot;  -o &quot;$(AS_PROJECT_PATH)\Temp\Objects\Config1\X20CP1686X\FWRules.br&quot; -zip -B 6.0.2 -z n.d -P &quot;$(AS_PROJECT_PATH)&quot; -c &quot;Config1&quot; -H &quot;$(AS_PROJECT_PATH)\Physical\Config1\Hardware.hw&quot;  -v 1.0.0" />
+  </Rule>
+  <Rule ID="#cpu_tp.mak">
+    <CommandLine Parameter=" -r -f &quot;$(AS_PROJECT_PATH)\Temp\Objects\Config1\X20CP1686X\#cpu_tp.mak&quot; -k" />
+  </Rule>
+  <Rule ID="$(AS_PROJECT_PATH)\binaries\config1\x20cp1686x\transfer.lst">
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\config1\x20cp1686x\ashwac.br" LastWriteTime="2026-08-31 04:56:24" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\config1\x20cp1686x\sysconf.br" LastWriteTime="2026-08-31 04:56:24" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\config1\x20cp1686x\asfw.br" LastWriteTime="2026-08-31 04:56:26" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\config1\x20cp1686x\ashwd.br" LastWriteTime="2026-08-31 04:56:26" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\config1\x20cp1686x\arconfig.br" LastWriteTime="2026-08-31 04:56:24" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\config1\x20cp1686x\udbdef.br" LastWriteTime="2026-06-16 11:37:06" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\config1\x20cp1686x\iomap.br" LastWriteTime="2026-08-31 04:56:24" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\config1\x20cp1686x\tcdata.br" LastWriteTime="2026-08-31 04:56:24" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\config1\x20cp1686x\uacsconfig.br" LastWriteTime="2026-08-31 04:56:24" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\config1\x20cp1686x\brrole.br" LastWriteTime="2026-08-31 04:56:24" />
+    <Prerequisite ID="$(AS_PROJECT_PATH)\temp\objects\config1\x20cp1686x\fwrules.br" LastWriteTime="2026-08-31 04:56:24" />
+    <CommandLine Parameter=" &quot;$(AS_PROJECT_PATH)\AS_MOCS_proto.apj&quot; -t &quot;$(AS_PROJECT_PATH)\Temp&quot; -o &quot;$(AS_PROJECT_PATH)\Binaries&quot; -c &quot;Config1&quot; -i &quot;$(AS_PATH)&quot; -S &quot;X20CP1686X&quot; -A &quot;X20CPx68x&quot; -Z &quot;OpcUaCs: 6.0.0, UnitSystem: n.d, TextSystem: n.d, RemanentData: n.d, IEC: n.d, FMUExport: n.d, AAS: n.d&quot; -C &quot;/COMT=2500 /IP=127.0.0.1 /PT=11169 /AM=*&quot; -D &quot;/IF=tcpip&quot; -M IA32 -T SG4" />
+  </Rule>
+</RuleSetOptions>

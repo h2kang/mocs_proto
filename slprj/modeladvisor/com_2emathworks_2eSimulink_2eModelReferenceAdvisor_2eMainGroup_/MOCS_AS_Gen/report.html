@@ -178,7 +178,7 @@
 -->
 </style>
 
-<script type="text/javascript"> <!-- /* Copyright 2013-2017 The MathWorks, Inc */
+<script type="text/javascript"> <!-- /* Copyright 2013-2026 The MathWorks, Inc. */
 /* define String.trim() method if not defined (used by filterByText() function) */
 if(!String.prototype.trim) {
   String.prototype.trim = function () {
@@ -305,8 +305,8 @@ function markEmptyFolders(){
 
 function updateVisibleChecks( /* show all flags */ checkbox ){
 	
-	var checkboxes = ["Failed Checkbox", "Passed Checkbox", "Warning Checkbox", "Not Run Checkbox", "Justified Checkbox", "Incomplete Checkbox"];
-	var nodeTypes = ["Failed Check","Passed Check",  "Warning Check", "Not Run Check", "Justified Check", "Incomplete Check"];
+	const checkboxes = ['Failed Checkbox', 'Passed Checkbox', 'Warning Checkbox', 'Not Run Checkbox', 'Justified Checkbox', 'Information Checkbox', 'Incomplete Checkbox'];
+    const nodeTypes = ['Failed Check', 'Passed Check', 'Warning Check', 'Not Run Check', 'Justified Check', 'Information Check', 'Incomplete Check'];
 	var textInput = document.getElementById("TxtFilterInput");
 	
 	
@@ -504,7 +504,7 @@ function setTextContent(element, value) {
 }
 
 function hideControlPanel(control){
-	var panelComponents = ["ControlsCheckFiltering", "ControlsView", "ControlsTOC"];
+	var panelComponents = ["ControlsCheckFiltering", "ControlsView", "ControlsTOC","TextFilter"];
 	var reportContent = document.querySelector(".ReportContent");
 	var controlPanel = document.getElementById("ControlPanel");
 	var isHidden = false;
@@ -722,13 +722,13 @@ Simulink Model Reference Conversion Advisor Report - <font color="#800000">MOCS_
 <tr>
 <td align="left" valign="top">
 <b>
-Simulink version: <font color="#800000">24.2</font>
+Simulink version: <font color="#800000">25.2</font>
 </b>
 
 </td>
 <td align="right" valign="top">
 <b>
-Model version: <font color="#800000">5.76</font>
+Model version: <font color="#800000">7.94</font>
 </b>
 
 </td>
@@ -743,7 +743,7 @@ System: <font color="#800000">MOCS_AS_Gen</font>
 </td>
 <td align="right" valign="top">
 <b>
-Current run: <font color="#800000">28-Nov-2025 16:53:03</font>
+Current run: <font color="#800000">30-Sep-2026 15:00:05</font>
 </b>
 
 </td>
@@ -753,7 +753,7 @@ Current run: <font color="#800000">28-Nov-2025 16:53:03</font>
 </table>
 <!-- Compile Status Flag --><!-- Service Status Flag -->
 <!-- mdladv_ignore_start --><div name = "Warning Check" id = "Warning Check" class="WarningCheck" style="margin-left: 0pt;"> <!-- mdladv_ignore_finish -->
-<p><hr /></p>  <a name="CheckRecord_57"></a><div class="CheckHeader" id="Header_com.mathworks.Simulink.ModelReferenceAdvisor.SubsystemContent">
+<p><hr /></p>  <a name="CheckRecord_58"></a><div class="CheckHeader" id="Header_com.mathworks.Simulink.ModelReferenceAdvisor.SubsystemContent">
 <!-- mdladv_ignore_start --><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAD3SURBVHgBzZI7EsFQFIb/I4oQRTSUsgOlNlqPGTtgB+yAHRg9Ywka/c0WFGp0aCgYxuvIZcwk8phkRuGr7uPc///P3AP8NVY9vbBqmgirSQRdiIrWApNhL01RTXUQB9FQDel+Wi/5tFmynWInTF2PnIDuSlu6q/kC1FxBHunIXDqRBKQ7GJ5iArX9UngTXJUe/NFJu/ZDBaQ7EZoIgtAStYwZKEA3ZeLcnzcrnLerLw3uuvcfd/vbKIExIsCgcnl6sFwJSHErS0rDOUqjuUeAiMeuFhxDEw2G8RmuVwtyaGIJvNmb02M2+RJ80MDuvxjnNT8wwy94AjZHSy+aGaDFAAAAAElFTkSuQmCC"  />&#160;<!-- mdladv_ignore_finish --><span class="CheckHeading" id="Heading_com.mathworks.Simulink.ModelReferenceAdvisor.SubsystemContent">
 ^ Check subsystem content</span>
 <!-- mdladv_ignore_start --><!-- mdladv_ignore_finish --><!-- mdladv_ignore_start --><!-- mdladv_ignore_finish --></div>
@@ -771,13 +771,13 @@ Warnings:
 
 </b>
 <font color="#C04C0B">
-<div><span onclick="collapseAll(this, '67e743cb-d80a-4a4c-9a5e-c603a5bfeabf','40420b29-9f2c-4573-b074-f2fda9d49b6d')" onmouseover="this.style.cursor = 'pointer'">
+<div><span onclick="collapseAll(this, '64b9e37a-8036-4b74-86c1-45e6c4f1672a','078d4f80-2dea-4878-8283-c1bb8147ec41')" onmouseover="this.style.cursor = 'pointer'">
 <img class="CollapseAllControlImage" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAACXBIWXMAAAsTAAALEwEAmpwYAAAABGdBTUEAALGOfPtRkwAAACBjSFJNAAB6JQAAgIMAAPn/AACA6QAAdTAAAOpgAAA6mAAAF2+SX8VGAAAAhklEQVR42mL8//8/AyUAIICYGCgEAAFEsQEAAUSxAQABxIIu0NTURDBQ6urqGGFsgABiwaagpqYOp+aWliYUPkAAUewFgACi2ACAAGLBKcGCafafP/8wxAACCKcB2BRjAwABRLEXAAKIYgMAAoiFmKjCBwACiJHSzAQQQBR7ASCAKDYAIMAAUtQUow+YsTsAAAAASUVORK5CYII="/>
 </span>
-<div id="67e743cb-d80a-4a4c-9a5e-c603a5bfeabf" class="AllCollapse">
+<div id="64b9e37a-8036-4b74-86c1-45e6c4f1672a" class="AllCollapse">
 <ul>
 <li>
-Input port 'EngineSpeed' no longer has a constant sample time because constant sample times are not supported at referenced model input ports.
+Running this check is not supported because the original subsystem '<a href="matlab:open_and_hilite_hyperlink ('MOCS_AS_Gen/Model_Flag/Model_Flag05_GELoadChange','error')">MOCS_AS_Gen/Model_Flag/Model_Flag05_GELoadChange</a>' has been converted to a referenced model.
 </li>
 
 </ul>

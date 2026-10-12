@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<Parameters>
+  <Connection>
+    <DeviceParameters>/IF=tcpip</DeviceParameters>
+    <ConnectionParameters>/COMT=2500 /IP=127.0.0.1 /PT=11169 /AM=*</ConnectionParameters>
+  </Connection>
+  <AsProject>
+    <ApjFullFileName>C:\Users\h2kan\Work\Git\mocs_proto\MOCS_AS\AS_MOCS_proto\AS_MOCS_proto.apj</ApjFullFileName>
+    <ProjectName>AS_MOCS_proto</ProjectName>
+    <ActiveConfigurationName>Config1</ActiveConfigurationName>
+    <LicenseDataFolder>C:\Users\h2kan\Work\Git\mocs_proto\MOCS_AS\AS_MOCS_proto\Temp\Objects\Config1\X20CP1686X</LicenseDataFolder>
+  </AsProject>
+  <General>
+    <DeleteParameterFile>false</DeleteParameterFile>
+  </General>
+</Parameters>
