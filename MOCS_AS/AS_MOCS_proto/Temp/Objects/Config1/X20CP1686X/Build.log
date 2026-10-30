@@ -1,2 +1,0 @@
-AS_MOCS_proto | Config1 | Build
-mingw32-make.exe, Error = False. Call = mingw32-make.exe  -r -f "C:\Users\h2kan\Work\Git\mocs_proto\MOCS_AS\AS_MOCS_proto\Temp\Objects\Config1\X20CP1686X\#cpu_tp.mak" -k
